@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "version": "1797113386406-1797347156674-a783d2235980",
+  "version": "1797113386406-1797347698519-6009a00bb801",
   "hashes": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "404.html": "0a2822d207c6f5f705629e6163d713abf8fec25e275eca14ad546908d9b42c80",
+    "404.html": "b93d37f5f349ba0a5fd062e0686251d2b49934542d02a87b2982bb4b28d3ebf9",
     "assets/_public-viewer-disabled-module-ChG-6rmU.js": "b51671d1c94fbc852a711123d7c68272c6eda3a70b70c3d7785d6a929b6677db",
     "assets/acclamator-0Sj0icos.webp": "70546b81ae433dff61242af452929ac06da85d80502b158601c652d6b4e3712d",
     "assets/AdminSyncBar-012LSQu5.js": "cf92ad0abcfda109ff53bfd6e1357b1389f7c672335b2e445c1d2d6097a12f8f",
@@ -1178,7 +1178,8 @@
     "images/transports/1787590689625_obraz_2026-08-24_185809600.webp": "696a745456c33abce0e57580a3d3184885901f9ad44fd559092159985e9e51b5",
     "images/ui/ui_panel_6ac12bcdf.png": "f21e82fd970fc206e0e9c7b4e318a2878cee46b469c8afd6acd60b52dac1a652",
     "images/ui/ui_panel_938677f75.png": "912842e0889ddea95731d398a814f0076ab5667e85bf9a75598a792b3d160ebe",
-    "index.html": "0a2822d207c6f5f705629e6163d713abf8fec25e275eca14ad546908d9b42c80",
+    "index.html": "b93d37f5f349ba0a5fd062e0686251d2b49934542d02a87b2982bb4b28d3ebf9",
+    "manifest.json": "37b5675ebf7fad14da4edb751589b0b3dabee3c3002fd2a25f516b9b290ad4cc",
     "sounds/ground-battle/equipment/aat-fire.wav": "87e808a46ce461557691265157aecac220202c312c683f0b37928044a9d054c6",
     "sounds/ground-battle/equipment/aat-move.wav": "c893eefaa13ed9efd009a4788436e7ad881a88aaaeaea3f9b19586a495bac075",
     "sounds/ground-battle/equipment/atte-fire.wav": "3976f50d3c7f92aacfc8ad76052e588a06691c2e4728098a8c795feeb2879f6e",
@@ -1211,14 +1212,14 @@
     "sounds/ground-battle/radio/hutts.mp3": "46999878d19cd7641cc5743f4f5d270aae656c69bb461fabf2b9604321569fdc",
     "sounds/ground-battle/radio/independent.mp3": "abc584530769424c9c0301ca32f47a0bf0585418ad5d82bfe9c412f481157bbc",
     "sounds/ground-battle/radio/unsc.mp3": "3d1380e3c6a7b66593b236afca02171b1403f378f09a20697ce036e0a4e736b9",
-    "viewer-release.json": "dc63c88bef63bd788e4197269001da1e87a6f61785f3f8758b67217d2c9176bb",
-    "viewer-snapshot.json": "e81a977ad6a68cd36de5775a72d84a449f0e842d7f78c5b8f97ee29a0e1ee853"
+    "viewer-release.json": "f240cef59e40fdeb9493c6e9f8fdfa60824556ab2299353fe7e7be348e799f6d",
+    "viewer-snapshot.json": "b47da3492261b7d6760ff2934d7776532a74e9970172a20cc71c3855a4f70531"
   },
   "campaign_version": 1797113386406,
-  "published_at": "2026-12-15T15:05:56.674Z",
+  "published_at": "2026-12-15T15:14:58.519Z",
   "base_path": "/Mapa-Galaktyczna-Gracze/",
-  "total_files": 1213,
-  "total_bytes": 121726093,
+  "total_files": 1214,
+  "total_bytes": 121726744,
   "files": [
     ".nojekyll",
     "404.html",
@@ -2397,6 +2398,7 @@
     "images/ui/ui_panel_6ac12bcdf.png",
     "images/ui/ui_panel_938677f75.png",
     "index.html",
+    "manifest.json",
     "sounds/ground-battle/equipment/aat-fire.wav",
     "sounds/ground-battle/equipment/aat-move.wav",
     "sounds/ground-battle/equipment/atte-fire.wav",
@@ -2434,5 +2436,5 @@
     "offline-manifest.json",
     "sw.js"
   ],
-  "worker_sha256": "1bb1c6be3dd4195c25eef6e717ce3940e21d2e2dfc9e1262fd8572023fa877a0"
+  "worker_sha256": "1c682112795d6d2ce2f0e2ac113c5f16e0f1f550c7fc62cdcaf8c0b5c0f58ec6"
 }
